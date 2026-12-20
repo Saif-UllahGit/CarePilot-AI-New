@@ -1,0 +1,31 @@
+# Core Web UI & Data
+streamlit>=1.38.0
+pandas>=2.2.0
+plotly>=5.22.0
+Pillow>=10.4.0
+
+# Configuration & Scheduling
+python-dotenv>=1.0.1
+APScheduler>=3.10.4
+
+# HTTP & LLM
+requests>=2.32.0
+groq>=0.11.0
+google-genai>=1.70.0
+
+# OCR (Free & open-source; requires Tesseract binary installed on OS for real OCR)
+pytesseract>=0.3.13
+
+# Optional alternative OCR (uncomment if you want to install PaddleOCR separately)
+# paddlepaddle>=2.6.0
+# paddleocr>=2.8.0
+
+# Voice: Speech-to-Text & Text-to-Speech
+SpeechRecognition>=3.10.4
+gTTS>=2.5.3
+
+# Security (optional - app uses stdlib PBKDF2-HMAC-SHA256 fallback if bcrypt absent)
+bcrypt>=4.2.0
+
+# Testing
+pytest>=8.3.0
